@@ -1,0 +1,51 @@
+sentence,label
+"I saw her duck beside the pond.",1
+"I saw her duck in the hallway.",1
+"The chicken is ready to eat.",1
+"Visiting relatives can be boring.",1
+"I watched the man with the telescope.",1
+"She saw the bat.",1
+"He gave her a ring.",1
+"Old men and women were waiting.",1
+"John told Mark that he was wrong.",1
+"Everyone didn't attend the meeting.",1
+"The duck swam across the pond.",0
+"The duck is a water bird.",0
+"The roasted chicken is ready to serve.",0
+"My relatives are visiting this weekend.",0
+"I watched the man through my telescope.",0
+"The baseball bat was next to the ball.",0
+"He gave her a gold wedding ring.",0
+"The older men and older women were waiting.",0
+"John told Mark that John had made a mistake.",0
+"Everyone attended the meeting.",0
+"I ate an apple after lunch.",0
+"The beautiful red flower is blooming.",0
+"She deposited money into her bank account.",0
+"We walked along the river bank.",0
+"The bat flew out of the cave at dusk.",0
+"The player swung the bat at the pitch.",0
+"The telephone rang during dinner.",0
+"He gave her a diamond ring for their wedding.",0
+"The dog barked loudly at night.",0
+"Tree bark protects the trunk.",0
+"Please place the book on the table.",0
+"The train arrived at the station on time.",0
+"Maya sent the signed contract to her manager.",0
+"Fresh bread is cooling on the kitchen counter.",0
+"The bright yellow sun rose above the hills.",0
+"A small kitten slept beside the warm fireplace.",0
+"The doctor reviewed the test results with the patient.",0
+"The team celebrated its victory after the final match.",0
+"The children planted flowers in the school garden.",0
+"The package will arrive tomorrow afternoon.",0
+"They discussed the budget during the planning meeting.",0
+"The museum opens at nine every morning.",0
+"I need to call the bank about my mortgage.",0
+"The river overflowed after three days of rain.",0
+"She caught the ball with her glove.",0
+"The phone call lasted only a few minutes.",0
+"We prepared dinner together on Sunday.",0
+"His blue bicycle is leaning against the fence.",0
+"The students completed their assignments before class.",0
+"Please water the plants while I am away.",0

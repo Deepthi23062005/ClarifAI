@@ -1,0 +1,4 @@
+-r requirements.txt
+flwr==1.13.1
+torch==2.5.1
+numpy==2.2.1
